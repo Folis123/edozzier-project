@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+nav{
+    text-align: center;
+    background-color: rgb(00,00,38);
+    color: white;
+    display: flex;
+    padding: 15px 10%;
+}
+
+nav ul{
+    gap: 20px;
+    text-align: center;
+    justify-content: space-between;
+    display: flex;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li a{
+    text-decoration: underline;
+}
+
+.hero{
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10%;
+    background-color: darkblue;
+}
+.hero text{
+    max-width: 50%;
+}
+
+.hero-text h1{
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.hero-text p{
+    margin: 40px;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
